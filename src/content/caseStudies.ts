@@ -220,8 +220,7 @@ export const caseStudies: readonly CaseStudy[] = [
     slug: "flatterlab",
     draft: false,
     title: "flatterlab.tech: a free platform for students",
-    summary:
-      "A free platform I co-founded that helps students build resumes and discover extracurriculars.",
+    summary: "A free platform I co-founded, with resume, study and PDF tools for students.",
     client: "flatterlab.tech",
     role: "Co-founder",
     stack: ["Next.js", "Tailwind CSS", "Framer Motion", "Node.js", "Vercel"],
