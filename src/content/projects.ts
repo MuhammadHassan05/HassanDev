@@ -237,9 +237,9 @@ export const engineerProjects: readonly EngineerProject[] = [
     track: "engineer",
     category: "web",
     title: "City-Pulse",
-    tags: ["React", "Node.js", "Supabase", "PostGIS"],
+    tags: ["React", "Node.js", "Express", "MongoDB"],
     description:
-      "GPS-based civic issue reporting with real-time upvoting and admin resolution tracking.",
+      "Civic issue reporting that sends each complaint to the right department and tracks its status.",
     footer: {
       kind: "link",
       label: "View code",
