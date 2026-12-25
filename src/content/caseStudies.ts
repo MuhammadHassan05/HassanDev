@@ -178,18 +178,43 @@ export const caseStudies: readonly CaseStudy[] = [
     track: "engineer",
     cover: { kind: "illustration", illustration: "talentminer" },
     project: "talentminer",
-    challenge: ["The goal: automate resume screening, from skill extraction to candidate ranking."],
+    challenge: [
+      "The goal: automate resume screening, from skill extraction to candidate ranking.",
+      "A useful result has to say more than a score. It should show which skills match the job description, which are missing and what to improve.",
+    ],
+    // Facts from the public repository: README.md, model/metadata.json and commit 457be76.
     work: {
-      kind: "paragraphs",
+      kind: "bullets",
       items: [
-        "Built, as a team project, an AI screening tool with NLTK-based skill extraction, job description matching and automated candidate ranking.",
+        "Built as a team project, with a Flask API, a React and TypeScript frontend and a scikit-learn model that predicts a resume's job category.",
+        "My commit to the shared repository added eight frontend pages: landing, sign up, login, dashboard, upload, results, profile and not found.",
+        "The dashboard checks whether the API and the model are ready before anyone runs an analysis.",
       ],
     },
+    decisions: [
+      {
+        decision: "Score meaning and skills together",
+        reason:
+          "The match score is 55% semantic similarity and 45% skill coverage, so a resume is not judged on keywords alone.",
+      },
+      {
+        decision: "Weight skills by the wording of the job description",
+        reason: "A skill marked as required or mandatory counts for more than a preferred one.",
+      },
+    ],
     result: {
-      metrics: [{ value: "100+", label: "resumes processed" }],
+      metrics: [
+        { value: "100+", label: "resumes processed" },
+        { value: "2,484", label: "resumes in the training data" },
+        { value: "0.60", label: "macro F1 across 24 job categories" },
+      ],
       summary:
         "TalentMiner processed 100+ resumes end to end: skill extraction with NLTK, matching against the job description and automated candidate ranking.",
     },
+    next: [
+      "Move users and analysis history from a JSON file to a real database.",
+      "Raise the category model's score, and add automated regression tests.",
+    ],
   },
   {
     slug: "flatterlab",
@@ -205,12 +230,17 @@ export const caseStudies: readonly CaseStudy[] = [
     cover: { kind: "illustration", illustration: "flatterlab-tech" },
     project: "flatterlab-tech",
     challenge: [
-      "The aim: help students build resumes and discover extracurricular activities, for free.",
+      "The aim: give students free tools for resumes, applications and coursework, without asking them to sign up first.",
     ],
+    // Facts from the live site and its sitemap, December 2026.
     work: {
-      kind: "paragraphs",
+      kind: "bullets",
       items: [
-        "I co-founded and built flatterlab.tech, a free SaaS platform, with Next.js, Tailwind CSS, Framer Motion and Node.js, deployed on Vercel.",
+        "Co-founded and built the platform with Next.js, Tailwind CSS, Framer Motion and Node.js, deployed on Vercel.",
+        "AI generators for resumes, cover letters, CV bullets, statements of purpose, quizzes and presentation outlines.",
+        "Calculators for CGPA and university admission merit, and an APA and MLA citation generator.",
+        "PDF and Word converters that run in the browser.",
+        "A university directory with fees, entrance tests and admission notes.",
       ],
     },
     result: {
