@@ -33,6 +33,19 @@ export const openSource: OpenSourceSection = {
   },
   contributions: [
     {
+      project: "Chart.js",
+      title: "Logarithmic axis labels",
+      date: "Dec 2026",
+      status: "In review",
+      detail:
+        "Some custom ticks on a logarithmic axis, such as 0.3, lost their label. Traced it to a floating point rounding error, fixed the comparison and added regression tests.",
+      link: {
+        label: "View pull request",
+        href: "https://github.com/chartjs/Chart.js/pull/12770",
+        newTab: true,
+      },
+    },
+    {
       project: "Hono",
       title: "Swagger Editor middleware",
       date: "Dec 2026",

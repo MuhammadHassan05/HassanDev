@@ -1,7 +1,7 @@
 /**
  * Which live project sites scripts/screenshots.mjs captures, and how each
- * capture is checked. Only projects with a public site are listed; every
- * other project keeps its illustration.
+ * capture is checked. Projects without a public site are either captured from
+ * a local run (localCaptures) or keep their illustration.
  *
  * Kept free of runtime imports so the capture script can load it directly
  * with Node's TypeScript support.
@@ -62,4 +62,14 @@ export const screenshotTargets: readonly ScreenshotTarget[] = [
     // Seasonal countdown bar and chat button.
     hideSelectors: ["#shopify-section-custom-announcement-bar", "shopify-chat"],
   },
+];
+
+/**
+ * Apps with no public site, run locally with sample data and captured by hand
+ * at 1440 x 900. JAIB shows two phone screens on a plain background.
+ */
+export const localCaptures: readonly IllustrationKey[] = [
+  "talentminer",
+  "city-pulse",
+  "jaib-expense-tracker",
 ];

@@ -16,7 +16,7 @@ import * as openSource from "@/content/openSource";
 import * as profile from "@/content/profile";
 import { projectImages } from "@/content/projectImages";
 import * as projectsModule from "@/content/projects";
-import { screenshotTargets } from "@/content/screenshots.config";
+import { localCaptures, screenshotTargets } from "@/content/screenshots.config";
 import * as services from "@/content/services";
 import * as site from "@/content/site";
 import * as skills from "@/content/skills";
@@ -143,7 +143,8 @@ describe("screenshot targets", () => {
   it("only ever has approved capture files in public/projects/", () => {
     const dir = join(ROOT, "public", "projects");
     const files = existsSync(dir) ? readdirSync(dir) : [];
-    const allowed = screenshotTargets.map((t) => `${t.project}.webp`);
+    const keys = [...screenshotTargets.map((t) => t.project), ...localCaptures];
+    const allowed = keys.map((key) => `${key}.webp`);
     for (const file of files) {
       expect(allowed, `unexpected file public/projects/${file}`).toContain(file);
     }
@@ -171,7 +172,10 @@ describe("approved project images", () => {
   it.each(approved)("%s has descriptive alt text naming its project", (key, image) => {
     const project = projects.find((p) => p.illustration === key);
     expect(project, "no project uses this key").toBeDefined();
-    expect(image?.alt).toBe(`${project?.title} homepage`);
+    // A site shows its homepage; an app run locally says what its picture shows.
+    const alt = image?.alt ?? "";
+    expect(alt.startsWith(`${project?.title} `), alt).toBe(true);
+    expect(alt.length).toBeGreaterThan(`${project?.title} `.length);
   });
 
   it("has an entry for every file in public/projects/", () => {
@@ -223,7 +227,7 @@ describe("flatterlab.tech search metric", () => {
 
   it("never quotes the old figure, clicks, CTR or average position anywhere in content", () => {
     const text = JSON.stringify(CONTENT_MODULES);
-    expect(text).not.toMatch(/2,770|2770|organic impressions/);
+    expect(text).not.toMatch(/2,770|\b2770\b|organic impressions/);
     expect(text).not.toMatch(/\bclicks?\b|\bCTR\b|average position/i);
   });
 });

@@ -61,6 +61,7 @@ const ALLOWED_EXTERNAL = [
   /^https:\/\/sonofoak\.com$/,
   // Pull requests in the open source section.
   /^https:\/\/github\.com\/honojs\/middleware\/pull\/2423$/,
+  /^https:\/\/github\.com\/chartjs\/Chart\.js\/pull\/12770$/,
 ];
 
 /** The CSP meta tags in a page. */
