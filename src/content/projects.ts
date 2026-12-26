@@ -296,7 +296,7 @@ export const studioProjects: readonly StudioProject[] = [
     title: "Son of Oak",
     tags: ["Shopify"],
     description: "Shopify development for the Son of Oak store.",
-    footer: { kind: "label", label: "Shopify development" },
+    footer: { kind: "link", label: "Visit store", href: "https://sonofoak.com", newTab: true },
     illustration: "son-of-oak",
   },
   {
@@ -306,7 +306,7 @@ export const studioProjects: readonly StudioProject[] = [
     tags: ["Client", "Shopify", "Liquid"],
     description:
       "Reworked the cart on a Vintage-theme store: a Place Order flow, auto-removing items at zero quantity, and WhatsApp plus email order notifications.",
-    footer: { kind: "label", label: "Cart logic · notifications" },
+    footer: { kind: "link", label: "Visit store", href: "https://tinyowlets.com", newTab: true },
     illustration: "tiny-owlets",
   },
   {
