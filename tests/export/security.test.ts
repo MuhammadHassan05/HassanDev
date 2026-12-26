@@ -56,6 +56,11 @@ const ALLOWED_EXTERNAL = [
   /^https:\/\/yetti\.ai$/,
   /^https:\/\/www\.vtestcorp\.com\/$/,
   /^https:\/\/www\.oneplace\.ca\/$/,
+  // "Visit store" links on the studio project cards.
+  /^https:\/\/tinyowlets\.com$/,
+  /^https:\/\/sonofoak\.com$/,
+  // Pull requests in the open source section.
+  /^https:\/\/github\.com\/honojs\/middleware\/pull\/2423$/,
 ];
 
 /** The CSP meta tags in a page. */

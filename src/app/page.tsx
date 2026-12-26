@@ -1,7 +1,7 @@
 /**
  * Engineer page (/). Copy from src/content; layout and order from the
- * redesign brief: hero, case studies, projects, experience, terminal,
- * education, skills and contact.
+ * redesign brief: hero, case studies, projects, experience, open source,
+ * terminal, education, skills and contact.
  */
 import type { Metadata } from "next";
 import { PageShell } from "@/components/layout/PageShell";
@@ -11,6 +11,7 @@ import { EducationSection } from "@/components/sections/EducationSection";
 import { EngineerHero } from "@/components/sections/EngineerHero";
 import { EngineerProjects } from "@/components/sections/EngineerProjects";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
+import { OpenSourceSection } from "@/components/sections/OpenSourceSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { TerminalSection } from "@/components/sections/TerminalSection";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -30,6 +31,7 @@ export default function HomePage() {
       <CaseStudiesBand track="engineer" />
       <EngineerProjects />
       <ExperienceSection content={experience.engineer} crossLink={pitch.engineer.crossLink} />
+      <OpenSourceSection />
       <TerminalSection />
       <EducationSection />
       <SkillsSection content={skills.engineer} id="skills" />

@@ -48,4 +48,18 @@ export const screenshotTargets: readonly ScreenshotTarget[] = [
     // Floating "Enquiry Form" callback panel.
     hideSelectors: [".nb-form"],
   },
+  {
+    project: "tiny-owlets",
+    url: "https://tinyowlets.com",
+    expectedKeyword: "TinyOwlets",
+    // Scrolling delivery notice, WhatsApp button, and the menu link that pushes the menu into the logo.
+    hideSelectors: [".top-notification-bar", ".whatsapp-float", "a[href$='/collections/all']"],
+  },
+  {
+    project: "son-of-oak",
+    url: "https://sonofoak.com",
+    expectedKeyword: "Son of Oak",
+    // Seasonal countdown bar and chat button.
+    hideSelectors: ["#shopify-section-custom-announcement-bar", "shopify-chat"],
+  },
 ];

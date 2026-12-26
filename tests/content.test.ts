@@ -12,6 +12,7 @@ import * as clients from "@/content/clients";
 import * as education from "@/content/education";
 import * as experience from "@/content/experience";
 import { illustrationKeys } from "@/content/illustrations";
+import * as openSource from "@/content/openSource";
 import * as profile from "@/content/profile";
 import { projectImages } from "@/content/projectImages";
 import * as projectsModule from "@/content/projects";
@@ -35,6 +36,7 @@ const CONTENT_MODULES = {
   clients,
   education,
   experience,
+  openSource,
   profile,
   projects: projectsModule,
   services,
