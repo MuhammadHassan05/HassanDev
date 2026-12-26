@@ -263,7 +263,7 @@ export const engineerProjects: readonly EngineerProject[] = [
     title: "JAIB Expense Tracker",
     tags: ["React Native", "Expo", "TypeScript", "NativeWind"],
     description:
-      "An 8-screen mobile expense tracker with CRUD, donut-chart analytics, budget tracking and local-first storage.",
+      "A mobile expense tracker in development. Log spending by category and date, see the month against a budget, and keep the data on your phone.",
     footer: { kind: "label", label: "Coming to Google Play" },
     illustration: "jaib-expense-tracker",
   },
