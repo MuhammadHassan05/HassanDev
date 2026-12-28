@@ -287,7 +287,7 @@ export const studioProjects: readonly StudioProject[] = [
     title: "TheMCShop",
     tags: ["Upwork", "Shopify"],
     description: "A Shopify store project delivered end to end for an Upwork client.",
-    footer: { kind: "label", label: "Shopify store" },
+    footer: { kind: "link", label: "Visit store", href: "https://themc.shop", newTab: true },
     illustration: "themcshop",
   },
   {

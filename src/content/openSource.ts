@@ -49,7 +49,7 @@ export const openSource: OpenSourceSection = {
       project: "Hono",
       title: "Swagger Editor middleware",
       date: "Dec 2026",
-      status: "In review",
+      status: "Merged",
       detail:
         "The editor page stayed blank when an option was written as a method. Traced it to invalid JavaScript in the generated page, fixed the output and added regression tests.",
       link: {
