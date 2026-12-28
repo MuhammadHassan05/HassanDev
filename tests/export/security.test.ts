@@ -59,6 +59,7 @@ const ALLOWED_EXTERNAL = [
   // "Visit store" links on the studio project cards.
   /^https:\/\/tinyowlets\.com$/,
   /^https:\/\/sonofoak\.com$/,
+  /^https:\/\/themc\.shop$/,
   // Pull requests in the open source section.
   /^https:\/\/github\.com\/honojs\/middleware\/pull\/2423$/,
   /^https:\/\/github\.com\/chartjs\/Chart\.js\/pull\/12770$/,

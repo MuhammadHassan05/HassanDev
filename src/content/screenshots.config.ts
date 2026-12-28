@@ -62,14 +62,23 @@ export const screenshotTargets: readonly ScreenshotTarget[] = [
     // Seasonal countdown bar and chat button.
     hideSelectors: ["#shopify-section-custom-announcement-bar", "shopify-chat"],
   },
+  {
+    project: "themcshop",
+    url: "https://themc.shop",
+    expectedKeyword: "Maasai",
+    // Chat button.
+    hideSelectors: ["shopify-chat", "inbox-online-store-chat", "#shopify-chat"],
+  },
 ];
 
 /**
- * Apps with no public site, run locally with sample data and captured by hand
- * at 1440 x 900. JAIB shows two phone screens on a plain background.
+ * Projects with no public site. Apps were run locally with sample data and
+ * captured by hand at 1440 x 900; JAIB shows two phone screens on a plain
+ * background. Hoodays is the brand's own logo file, cropped to the same size.
  */
 export const localCaptures: readonly IllustrationKey[] = [
   "talentminer",
   "city-pulse",
   "jaib-expense-tracker",
+  "hoodays-streetwear",
 ];

@@ -34,4 +34,10 @@ export const projectImages: Partial<Record<IllustrationKey, ProjectImage>> = {
     height: 900,
   },
   "son-of-oak": { alt: "Son of Oak homepage", width: 1440, height: 900 },
+  themcshop: { alt: "TheMCShop homepage", width: 1440, height: 900 },
+  "hoodays-streetwear": {
+    alt: "Hoodays Streetwear logo in cream on maroon",
+    width: 1440,
+    height: 900,
+  },
 };
