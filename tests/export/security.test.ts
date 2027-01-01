@@ -56,6 +56,7 @@ const ALLOWED_EXTERNAL = [
   /^https:\/\/yetti\.ai$/,
   /^https:\/\/www\.vtestcorp\.com\/$/,
   /^https:\/\/www\.oneplace\.ca\/$/,
+  /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.restrainify$/,
   // "Visit store" links on the studio project cards.
   /^https:\/\/tinyowlets\.com$/,
   /^https:\/\/sonofoak\.com$/,

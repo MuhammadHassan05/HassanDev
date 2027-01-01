@@ -19,6 +19,7 @@ export const illustrationKeys = [
   "oneplace-canada",
   "pikzels",
   "redish-crm",
+  "restrainify",
   "shopify-to-galaxy-middleware",
   "son-of-oak",
   "talentminer",
