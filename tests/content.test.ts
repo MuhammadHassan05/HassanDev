@@ -185,17 +185,17 @@ describe("approved project images", () => {
 });
 
 describe("counts stated in the design copy", () => {
-  it("has 14 engineer projects", () => {
-    expect(engineerProjects).toHaveLength(14);
+  it("has 15 engineer projects", () => {
+    expect(engineerProjects).toHaveLength(15);
     expect(projectsModule.engineerProjectsIntro.section.description).toContain(
       `${engineerProjects.length} projects`,
     );
   });
 
-  it("splits them 6 AI, 6 web, 2 mobile like the filter tabs", () => {
+  it("splits them 6 AI, 6 web, 3 mobile like the filter tabs", () => {
     const count = (category: string) =>
       engineerProjects.filter((project) => project.category === category).length;
-    expect([count("ai"), count("web"), count("mobile")]).toEqual([6, 6, 2]);
+    expect([count("ai"), count("web"), count("mobile")]).toEqual([6, 6, 3]);
   });
 });
 

@@ -36,7 +36,7 @@ export const openSource: OpenSourceSection = {
       project: "Chart.js",
       title: "Logarithmic axis labels",
       date: "Dec 2026",
-      status: "In review",
+      status: "Merged",
       detail:
         "Some custom ticks on a logarithmic axis, such as 0.3, lost their label. Traced it to a floating point rounding error, fixed the comparison and added regression tests.",
       link: {

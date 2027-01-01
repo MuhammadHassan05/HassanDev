@@ -18,6 +18,7 @@ import { JaibExpenseTrackerIllustration } from "./JaibExpenseTracker";
 import { OnePlaceCanadaIllustration } from "./OnePlaceCanada";
 import { PikzelsIllustration } from "./Pikzels";
 import { ReDishCrmIllustration } from "./ReDishCrm";
+import { RestrainifyIllustration } from "./Restrainify";
 import { ShopifyToGalaxyMiddlewareIllustration } from "./ShopifyToGalaxyMiddleware";
 import { SonOfOakIllustration } from "./SonOfOak";
 import { TalentMinerIllustration } from "./TalentMiner";
@@ -48,6 +49,7 @@ export const illustrations: Record<IllustrationKey, ComponentType<IllustrationPr
   "oneplace-canada": OnePlaceCanadaIllustration,
   pikzels: PikzelsIllustration,
   "redish-crm": ReDishCrmIllustration,
+  restrainify: RestrainifyIllustration,
   "shopify-to-galaxy-middleware": ShopifyToGalaxyMiddlewareIllustration,
   "son-of-oak": SonOfOakIllustration,
   talentminer: TalentMinerIllustration,

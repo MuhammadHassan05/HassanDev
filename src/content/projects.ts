@@ -63,7 +63,7 @@ export const engineerProjectsIntro: EngineerProjectsIntro = {
   section: {
     title: "Things I have engineered",
     description:
-      "14 projects across AI, web platforms, mobile and research. Filter to focus on one area.",
+      "15 projects across AI, web platforms, mobile and research. Filter to focus on one area.",
   },
   filterLabel: "Filter projects by type",
   allTabLabel: "All",
@@ -90,7 +90,7 @@ export const engineerProjectsIntro: EngineerProjectsIntro = {
       tabLabel: "Mobile & Research",
       tabShortLabel: "Mobile",
       title: "Mobile & Research",
-      description: "Cross-platform mobile apps and deep learning research.",
+      description: "Mobile apps and deep learning research.",
     },
   ],
 };
@@ -256,6 +256,21 @@ export const engineerProjects: readonly EngineerProject[] = [
     description: "Stabilization and ongoing development of a cattle exchange platform.",
     footer: { kind: "label", label: "Platform development" },
     illustration: "cattle-exchange-platform",
+  },
+  {
+    track: "engineer",
+    category: "mobile",
+    title: "Restrainify",
+    tags: ["Android", "Google Play"],
+    description:
+      "An Android app that blocks distracting apps, adult content and endless short videos, and sets daily limits. Built on my own, with 100+ downloads.",
+    footer: {
+      kind: "link",
+      label: "View on Google Play",
+      href: "https://play.google.com/store/apps/details?id=com.restrainify",
+      newTab: true,
+    },
+    illustration: "restrainify",
   },
   {
     track: "engineer",
